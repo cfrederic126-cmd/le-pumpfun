@@ -1,131 +1,134 @@
 {
   "ob:USD1USDT:VENTE": "active",
+  "ob:PEPEUSDT:ACHAT": "active",
   "ob:FDUSDUSDT:VENTE": "active",
   "ob:NVDABUSDT:VENTE": "active",
-  "ob:XPLUSDT:ACHAT": "active",
   "ob:PUMPUSDT:ACHAT": "active",
+  "ob:WLDUSDT:ACHAT": "active",
+  "ob:AAVEUSDT:ACHAT": "active",
   "wallsnap:BTCUSDT": {},
   "wallsnap:USDCUSDT": {},
   "wallsnap:ETHUSDT": {},
   "wallsnap:SOLUSDT": {},
-  "wallsnap:ZECUSDT": {},
   "wallsnap:USD1USDT": {
-    "bid": {
-      "price": 0.9984,
-      "qty": 2451863.0
-    },
     "ask": {
       "price": 1.00139,
       "qty": 6306305.0
     }
   },
+  "wallsnap:ZECUSDT": {},
   "wallsnap:XRPUSDT": {},
   "wallsnap:BNBUSDT": {},
   "wallsnap:NEARUSDT": {},
   "wallsnap:RWUSDUSDT": {
     "bid": {
       "price": 1.0,
-      "qty": 28847404.0
+      "qty": 22497414.0
     },
     "ask": {
       "price": 1.0002,
-      "qty": 10030308.0
+      "qty": 9930201.0
+    }
+  },
+  "wallsnap:STRKUSDT": {
+    "ask": {
+      "price": 0.064,
+      "qty": 1909710.92
     }
   },
   "wallsnap:HYPEUSDT": {},
   "wallsnap:DOGEUSDT": {},
-  "wallsnap:RLUSDUSDT": {
-    "bid": {
-      "price": 1.001,
-      "qty": 6314325.0
-    },
-    "ask": {
-      "price": 1.0012,
-      "qty": 8074566.0
-    }
-  },
   "wallsnap:PEPEUSDT": {
     "bid": {
-      "price": 2.97e-06,
-      "qty": 192592823918.0
+      "price": 3.08e-06,
+      "qty": 162363944085.0
     },
     "ask": {
-      "price": 3.03e-06,
-      "qty": 70115404359.0
+      "price": 3.14e-06,
+      "qty": 82081946241.0
     }
   },
-  "wallsnap:STRKUSDT": {
-    "bid": {
-      "price": 0.059,
-      "qty": 971120.42
-    }
-  },
+  "wallsnap:ALGOUSDT": {},
   "wallsnap:TRXUSDT": {},
   "wallsnap:UNIUSDT": {},
   "wallsnap:SUIUSDT": {},
-  "wallsnap:ALGOUSDT": {},
-  "wallsnap:LINKUSDT": {},
-  "wallsnap:ADAUSDT": {},
-  "wallsnap:ENAUSDT": {},
-  "wallsnap:UUSDT": {
+  "wallsnap:CKBUSDT": {},
+  "wallsnap:RLUSDUSDT": {
     "bid": {
-      "price": 1.0002,
-      "qty": 4520936.0
-    }
-  },
-  "wallsnap:FDUSDUSDT": {},
-  "wallsnap:LTCUSDT": {},
-  "wallsnap:WBTCUSDT": {
-    "bid": {
-      "price": 43113.34,
-      "qty": 0.70584
+      "price": 1.0009,
+      "qty": 6987918.0
     },
     "ask": {
-      "price": 43199.02,
-      "qty": 0.65296
+      "price": 1.0011,
+      "qty": 7237355.0
+    }
+  },
+  "wallsnap:ADAUSDT": {},
+  "wallsnap:ENAUSDT": {},
+  "wallsnap:UUSDT": {},
+  "wallsnap:LTCUSDT": {
+    "ask": {
+      "price": 33.3,
+      "qty": 3074.935
+    }
+  },
+  "wallsnap:LINKUSDT": {},
+  "wallsnap:HBARUSDT": {
+    "ask": {
+      "price": 0.04931,
+      "qty": 2381305.0
     }
   },
   "wallsnap:TAOUSDT": {
     "ask": {
-      "price": 148.4,
-      "qty": 527.5878
+      "price": 151.0,
+      "qty": 569.6896
     }
   },
-  "wallsnap:CKBUSDT": {
+  "wallsnap:WBTCUSDT": {
+    "bid": {
+      "price": 43816.47,
+      "qty": 0.65841
+    },
     "ask": {
-      "price": 0.001705,
-      "qty": 4552958.0
+      "price": 43902.91,
+      "qty": 0.63092
     }
   },
-  "wallsnap:NVDABUSDT": {},
-  "wallsnap:HBARUSDT": {
-    "ask": {
-      "price": 0.05552,
-      "qty": 730727.0
-    }
-  },
+  "wallsnap:FDUSDUSDT": {},
   "wallsnap:XLMUSDT": {},
+  "wallsnap:CRCLBUSDT": {},
   "wallsnap:AVAXUSDT": {},
-  "wallsnap:WLDUSDT": {},
   "wallsnap:XAUTUSDT": {
     "bid": {
       "price": 3717.0,
-      "qty": 134.5193
+      "qty": 134.5596
     },
     "ask": {
       "price": 3784.51,
       "qty": 132.1176
     }
   },
-  "wallsnap:CRCLBUSDT": {},
-  "wallsnap:PAXGUSDT": {},
-  "wallsnap:MSTRBUSDT": {},
-  "wallsnap:XPLUSDT": {},
-  "wallsnap:PUMPUSDT": {
-    "bid": {
-      "price": 0.00217,
-      "qty": 38096931.0
+  "wallsnap:NVDABUSDT": {},
+  "wallsnap:MEMEUSDT": {
+    "ask": {
+      "price": 0.000435,
+      "qty": 7249393.0
     }
   },
-  "wallsnap:AAVEUSDT": {}
+  "wallsnap:PUMPUSDT": {},
+  "wallsnap:TRUMPUSDT": {},
+  "wallsnap:WLDUSDT": {
+    "bid": {
+      "price": 0.1933,
+      "qty": 474970.1
+    }
+  },
+  "wallsnap:XPLUSDT": {},
+  "wallsnap:AAVEUSDT": {
+    "bid": {
+      "price": 78.5,
+      "qty": 5663.208
+    }
+  }
 }
