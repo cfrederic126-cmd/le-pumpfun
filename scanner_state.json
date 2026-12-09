@@ -1,12 +1,10 @@
 {
-  "ob:USDCUSDT:ACHAT": "active",
+  "ob:SOLUSDT:ACHAT": "active",
+  "ob:USD1USDT:VENTE": "active",
   "ob:ZECUSDT:ACHAT": "active",
-  "ob:STRKUSDT:ACHAT": "active",
-  "ob:RWUSDUSDT:VENTE": "active",
+  "ob:NVDABUSDT:ACHAT": "active",
+  "ob:XAUTUSDT:ACHAT": "active",
   "ob:WINUSDT:VENTE": "active",
-  "ob:UNIUSDT:ACHAT": "active",
-  "ob:FFUSDT:ACHAT": "active",
-  "ob:PORTALUSDT:ACHAT": "active",
   "ob:FDUSDUSDT:VENTE": "active",
   "wallsnap:USDCUSDT": {},
   "wallsnap:BTCUSDT": {},
@@ -14,94 +12,105 @@
   "wallsnap:SOLUSDT": {},
   "wallsnap:USD1USDT": {
     "bid": {
-      "price": 0.99947,
-      "qty": 4862040.0
-    },
-    "ask": {
-      "price": 1.00139,
-      "qty": 6306305.0
+      "price": 0.9997,
+      "qty": 3114591.0
     }
   },
   "wallsnap:ZECUSDT": {},
-  "wallsnap:XRPUSDT": {},
-  "wallsnap:BNBUSDT": {},
-  "wallsnap:NEARUSDT": {},
-  "wallsnap:STRKUSDT": {
+  "wallsnap:ENAUSDT": {},
+  "wallsnap:NVDABUSDT": {
     "bid": {
-      "price": 0.05,
-      "qty": 5253738.24
+      "price": 126.8,
+      "qty": 1608.48
+    },
+    "ask": {
+      "price": 131.0,
+      "qty": 813.659
     }
   },
-  "wallsnap:NVDABUSDT": {},
+  "wallsnap:XRPUSDT": {},
+  "wallsnap:NEARUSDT": {},
+  "wallsnap:BNBUSDT": {},
+  "wallsnap:STRKUSDT": {},
   "wallsnap:RWUSDUSDT": {
     "bid": {
       "price": 1.0,
-      "qty": 11047559.0
-    }
-  },
-  "wallsnap:ENAUSDT": {},
-  "wallsnap:RLUSDUSDT": {
-    "bid": {
-      "price": 1.0008,
-      "qty": 5460230.0
-    },
-    "ask": {
-      "price": 1.0011,
-      "qty": 6303268.0
+      "qty": 12686069.0
     }
   },
   "wallsnap:UUSDT": {},
+  "wallsnap:EDENUSDT": {},
+  "wallsnap:PEPEUSDT": {
+    "bid": {
+      "price": 3.66e-06,
+      "qty": 128725507255.0
+    }
+  },
   "wallsnap:SOXLBUSDT": {},
   "wallsnap:HYPEUSDT": {},
-  "wallsnap:PEPEUSDT": {},
-  "wallsnap:EDENUSDT": {},
-  "wallsnap:DOGEUSDT": {},
-  "wallsnap:LTCUSDT": {},
-  "wallsnap:WINUSDT": {
+  "wallsnap:RLUSDUSDT": {
     "bid": {
+      "price": 1.0007,
+      "qty": 5574388.0
+    },
+    "ask": {
+      "price": 1.0009,
+      "qty": 5839462.0
+    }
+  },
+  "wallsnap:XAUTUSDT": {
+    "ask": {
+      "price": 3756.52,
+      "qty": 133.102
+    }
+  },
+  "wallsnap:DOGEUSDT": {},
+  "wallsnap:WINUSDT": {
+    "ask": {
       "price": 4.973e-05,
-      "qty": 201085863.0
+      "qty": 603257590.0
     }
   },
   "wallsnap:TRXUSDT": {},
-  "wallsnap:SUIUSDT": {},
-  "wallsnap:XAUTUSDT": {
+  "wallsnap:LTCUSDT": {
     "bid": {
-      "price": 3719.19,
-      "qty": 134.4379
-    },
-    "ask": {
-      "price": 3786.97,
-      "qty": 132.0317
+      "price": 34.0,
+      "qty": 4858.712
     }
   },
   "wallsnap:INITUSDT": {
     "bid": {
-      "price": 0.14191,
+      "price": 0.1409,
       "qty": 87000.0
     },
     "ask": {
-      "price": 0.14639,
+      "price": 0.14541,
       "qty": 87000.0
     }
   },
   "wallsnap:UNIUSDT": {},
-  "wallsnap:PAXGUSDT": {},
+  "wallsnap:SUIUSDT": {},
+  "wallsnap:ANTBUSDT": {},
   "wallsnap:FFUSDT": {},
   "wallsnap:ALGOUSDT": {},
-  "wallsnap:SPCXBUSDT": {},
-  "wallsnap:ANTBUSDT": {},
-  "wallsnap:ADAUSDT": {},
-  "wallsnap:AAVEUSDT": {},
   "wallsnap:PORTALUSDT": {},
-  "wallsnap:MSTRBUSDT": {},
-  "wallsnap:SOXSBUSDT": {},
-  "wallsnap:TAOUSDT": {},
+  "wallsnap:SPCXBUSDT": {},
+  "wallsnap:PAXGUSDT": {},
+  "wallsnap:AAVEUSDT": {},
   "wallsnap:LINKUSDT": {},
+  "wallsnap:ADAUSDT": {},
+  "wallsnap:NMRUSDT": {
+    "ask": {
+      "price": 8.3,
+      "qty": 1374.75
+    }
+  },
+  "wallsnap:TAOUSDT": {},
+  "wallsnap:SNDKBUSDT": {},
   "wallsnap:FDUSDUSDT": {
     "bid": {
-      "price": 0.9947,
-      "qty": 402043.0
+      "price": 0.9953,
+      "qty": 411901.0
     }
   }
 }
