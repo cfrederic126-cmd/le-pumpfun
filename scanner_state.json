@@ -1,6 +1,7 @@
 {
   "ob:USD1USDT:VENTE": "active",
-  "ob:UNIUSDT:ACHAT": "active",
+  "ob:INITUSDT:ACHAT": "active",
+  "ob:FFUSDT:ACHAT": "active",
   "wallsnap:BTCUSDT": {},
   "wallsnap:USDCUSDT": {},
   "wallsnap:ETHUSDT": {},
@@ -13,61 +14,51 @@
   },
   "wallsnap:XRPUSDT": {},
   "wallsnap:MMTUSDT": {},
-  "wallsnap:ZECUSDT": {
-    "ask": {
-      "price": 676.0,
-      "qty": 1718.069
-    }
-  },
+  "wallsnap:ZECUSDT": {},
   "wallsnap:BNBUSDT": {},
+  "wallsnap:ENAUSDT": {},
   "wallsnap:PEPEUSDT": {},
+  "wallsnap:HYPEUSDT": {},
+  "wallsnap:UUSDT": {},
   "wallsnap:RLUSDUSDT": {
     "bid": {
       "price": 1.0006,
-      "qty": 5707689.0
+      "qty": 6201487.0
     },
     "ask": {
       "price": 1.0008,
-      "qty": 7951368.0
+      "qty": 7159899.0
     }
   },
-  "wallsnap:UUSDT": {},
-  "wallsnap:HYPEUSDT": {},
-  "wallsnap:ENAUSDT": {},
-  "wallsnap:INITUSDT": {
-    "ask": {
-      "price": 0.305,
-      "qty": 61933.6
-    }
-  },
+  "wallsnap:INITUSDT": {},
   "wallsnap:NEARUSDT": {},
-  "wallsnap:DOGEUSDT": {
+  "wallsnap:DOGEUSDT": {},
+  "wallsnap:WLDUSDT": {},
+  "wallsnap:UNIUSDT": {},
+  "wallsnap:EDENUSDT": {
     "bid": {
-      "price": 0.04938,
-      "qty": 6742838.0
+      "price": 0.07491,
+      "qty": 213152.1
     }
   },
-  "wallsnap:UNIUSDT": {},
-  "wallsnap:WLDUSDT": {},
-  "wallsnap:EDENUSDT": {},
   "wallsnap:SUIUSDT": {},
   "wallsnap:STRKUSDT": {},
   "wallsnap:LTCUSDT": {},
   "wallsnap:ADAUSDT": {},
   "wallsnap:TAOUSDT": {},
   "wallsnap:FETUSDT": {},
-  "wallsnap:ANTBUSDT": {},
   "wallsnap:TRXUSDT": {},
   "wallsnap:LINKUSDT": {},
   "wallsnap:FFUSDT": {},
-  "wallsnap:NVDABUSDT": {},
   "wallsnap:LISTAUSDT": {},
   "wallsnap:VIRTUALUSDT": {},
-  "wallsnap:SOXLBUSDT": {},
-  "wallsnap:AAVEUSDT": {},
-  "wallsnap:BCHUSDT": {},
   "wallsnap:ARBUSDT": {},
+  "wallsnap:BCHUSDT": {},
+  "wallsnap:AAVEUSDT": {},
+  "wallsnap:PNUTUSDT": {},
   "wallsnap:PUMPUSDT": {},
-  "wallsnap:FILUSDT": {},
-  "wallsnap:PNUTUSDT": {}
+  "wallsnap:WOOUSDT": {},
+  "wallsnap:BARDUSDT": {},
+  "wallsnap:XLMUSDT": {},
+  "wallsnap:SOXLBUSDT": {}
 }
